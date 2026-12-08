@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py @LinZap
+/src/backend/database.py @LinZap
+/src/backend/routers/auth.py @LinZap
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/ @LinZap
